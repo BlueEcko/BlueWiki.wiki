@@ -23,5 +23,7 @@ Current VR Tab Settings
 
 ## Other places to find info and useful discord server links.
 [VR4DCS Discord](https://discord.gg/a2HuGsA)
+
 [OpenXR Toolkit Discord](https://discord.gg/WXFshwMnke)
+
 [OpenComposite Discord](https://discord.gg/zYA6Tzs)
