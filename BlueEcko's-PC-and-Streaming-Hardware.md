@@ -30,6 +30,6 @@ I use and recommend [PREDATOR MOUNTS](https://www.predatormounts.com/discount/BL
 * MousePad Desk/Table Mount × 1 Stalker Series
 ## VR
 * HP Reverb G2 V2 Headset.
-See this wiki page for current VR Settings and tools I use.
+* [See this wiki page for current VR Settings and tools I use.](https://github.com/BlueEcko/BlueWiki/wiki/BlueEcko's-VR-Settings-and-Links)
 ## CHAIR
 * Respawn Mesh Black
