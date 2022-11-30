@@ -1,0 +1,27 @@
+Below you'll find my current settings or links to guides about how I have configured my VR equipment and settings.
+
+# My Hardware
+
+ - CPU - Ryzen 9 5900X (URL)
+ - GPU - Nvidia 3080TI
+ - RAM - 64Gb DDR4-4000 GSkill (URL)
+ - Headset - HP Reverb G2
+
+## NVIDIA CARD SETTINGS
+I have followed Thrud's recommendations on Nvidia Control Panel Settings from the link below.  Some options in my control panel are not on his page, but those were left at default if they are not specified to change by his document.
+[How To Tune Your NVIDIA Control Panel Settings In The Reverb G1 / G2-VR4DCS](https://vr4dcs.com/2020/10/19/fix-nvidia-g2-control-panel-settings/)
+## OPEN COMPOSITE
+I recommend the use of Open Composite.  I've found it works better with my hardware and seems to be more optimized.  Open Composite will bypass the need for running SteamVR between your Oculus or WMR headset and DCS.  The latest versions will install system wide and running the tool will allow you to globally switch to SteamVR or back to OpenXR for the rendering, or settings can be configured per application.
+[OpenComposite Link and Install Instructions](https://gitlab.com/znixian/OpenOVR#downloading-and-installation)
+## OPENXR TOOL KIT
+In addition to OpenComposite, I have been running OPENXR Toolkit and have found some good performance or visual gains from the use of this tool.  Some of the settings I use are visually tweaking the contrast or color vibrance in headset.  Play around with Turbo Mode to see if it gives you an increase.  I've also been testing some of the motion smoothing to see if that translates into a smoother picture for viewers of the stream
+[OpenXR Toolkit](https://mbucchia.github.io/OpenXR-Toolkit/)
+## DCS GAME SETTINGS
+Current Graphics Settings
+
+Current VR Tab Settings
+
+## Other places to find info and useful discord server links.
+[VR4DCS Discord](https://discord.gg/a2HuGsA)
+[OpenXR Toolkit Discord](https://discord.gg/WXFshwMnke)
+[OpenComposite Discord](https://discord.gg/zYA6Tzs)
