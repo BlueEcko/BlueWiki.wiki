@@ -34,6 +34,13 @@ Current VR Tab Settings
 [![Image from Gyazo](https://i.gyazo.com/ac21eadeeee386ef9c902b0296bfaaca.jpg)](https://gyazo.com/ac21eadeeee386ef9c902b0296bfaaca)
 [![Image from Gyazo](https://i.gyazo.com/ac21eadeeee386ef9c902b0296bfaaca.jpg)](https://gyazo.com/ac21eadeeee386ef9c902b0296bfaaca)
 
+## Current OBS Capture Solution
+Currently I am using a plugin for OBS that ties into Open Composite and captures it directly from the OpenXR stream.
+
+[https://github.com/Jabbah/OpenXR-Layer-OBSMirror/releases](https://github.com/Jabbah/OpenXR-Layer-OBSMirror/releases)
+
+I have two different inputs using the plugin that are sized differently for DCS and MSFS, the only difference is the MSFS capture needs to be cropped or zoomed a little more to cut off the VR masking/black area.  For DCS there is a file that will get rid of the VR mask. If you're looking for that reach out to me on discord. I have a file saved but cannot locate the source to link right now.
+
 ## Other places to find info and useful discord server links.
 [VR4DCS Discord](https://discord.gg/a2HuGsA)
 
