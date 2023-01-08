@@ -13,7 +13,7 @@ I have followed Thrud's recommendations on Nvidia Control Panel Settings from th
 **NEW 01/07/2022 SETTINGS
 ![](https://gyazo.com/6f98d2af00a86f75519820c9b8e4a516)
 ![](https://gyazo.com/c0fb749ef4f623cb1eab659e6406e86c)
-![](https://gyazo.com/d517ac52e0c5c2c191527d1405f87d1e)
+[![Image from Gyazo](https://i.gyazo.com/d517ac52e0c5c2c191527d1405f87d1e.png)](https://gyazo.com/d517ac52e0c5c2c191527d1405f87d1e)
 
 ## OPEN COMPOSITE
 I recommend the use of Open Composite.  I've found it works better with my hardware and seems to be more optimized.  Open Composite will bypass the need for running SteamVR between your Oculus or WMR headset and DCS.  The latest versions will install system wide and running the tool will allow you to globally switch to SteamVR or back to OpenXR for the rendering, or settings can be configured per application.
