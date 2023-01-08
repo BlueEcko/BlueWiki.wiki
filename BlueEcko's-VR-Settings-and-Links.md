@@ -11,8 +11,8 @@ Below you'll find my current settings or links to guides about how I have config
 I have followed Thrud's recommendations on Nvidia Control Panel Settings from the link below.  Some options in my control panel are not on his page, but those were left at default if they are not specified to change by his document.
 [How To Tune Your NVIDIA Control Panel Settings In The Reverb G1 / G2-VR4DCS](https://vr4dcs.com/2020/10/19/fix-nvidia-g2-control-panel-settings/)
 **NEW 01/07/2022 SETTINGS
-![](https://gyazo.com/6f98d2af00a86f75519820c9b8e4a516)
-![](https://gyazo.com/c0fb749ef4f623cb1eab659e6406e86c)
+[![Image from Gyazo](https://i.gyazo.com/6f98d2af00a86f75519820c9b8e4a516.png)](https://gyazo.com/6f98d2af00a86f75519820c9b8e4a516)
+[![Image from Gyazo](https://i.gyazo.com/c0fb749ef4f623cb1eab659e6406e86c.png)](https://gyazo.com/c0fb749ef4f623cb1eab659e6406e86c)
 [![Image from Gyazo](https://i.gyazo.com/d517ac52e0c5c2c191527d1405f87d1e.png)](https://gyazo.com/d517ac52e0c5c2c191527d1405f87d1e)
 
 ## OPEN COMPOSITE
@@ -22,17 +22,17 @@ I recommend the use of Open Composite.  I've found it works better with my hardw
 In addition to OpenComposite, I have been running OPENXR Toolkit and have found some good performance or visual gains from the use of this tool.  Some of the settings I use are visually tweaking the contrast or color vibrance in headset.  Play around with Turbo Mode to see if it gives you an increase.  I've also been testing some of the motion smoothing to see if that translates into a smoother picture for viewers of the stream
 [OpenXR Toolkit](https://mbucchia.github.io/OpenXR-Toolkit/)
 ##OTHER SYSTEM SETTINGS
-![](https://gyazo.com/eb720b04e43d648b1ce11a6b633d4c42)
-![](https://gyazo.com/715ee3153f6a3c8103faf0dfba97ad54)
+[![Image from Gyazo](https://i.gyazo.com/eb720b04e43d648b1ce11a6b633d4c42.png)](https://gyazo.com/eb720b04e43d648b1ce11a6b633d4c42)
+[![Image from Gyazo](https://i.gyazo.com/715ee3153f6a3c8103faf0dfba97ad54.png)](https://gyazo.com/715ee3153f6a3c8103faf0dfba97ad54)
 
 ## DCS GAME SETTINGS
 Current Graphics Settings
 
 Current VR Tab Settings
 ## CURRENT MSFS SETTINGS
-![](https://gyazo.com/4ecde09bfa0b4a0ec7edd06186921896)
-![](https://gyazo.com/ac21eadeeee386ef9c902b0296bfaaca)
-![](https://gyazo.com/797f71d769f559eaabcde412ec70da62)
+[![Image from Gyazo](https://i.gyazo.com/4ecde09bfa0b4a0ec7edd06186921896.jpg)](https://gyazo.com/4ecde09bfa0b4a0ec7edd06186921896)
+[![Image from Gyazo](https://i.gyazo.com/ac21eadeeee386ef9c902b0296bfaaca.jpg)](https://gyazo.com/ac21eadeeee386ef9c902b0296bfaaca)
+[![Image from Gyazo](https://i.gyazo.com/ac21eadeeee386ef9c902b0296bfaaca.jpg)](https://gyazo.com/ac21eadeeee386ef9c902b0296bfaaca)
 
 ## Other places to find info and useful discord server links.
 [VR4DCS Discord](https://discord.gg/a2HuGsA)
