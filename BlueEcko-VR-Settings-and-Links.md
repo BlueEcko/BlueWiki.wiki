@@ -22,8 +22,8 @@ I recommend the use of Open Composite.  I've found it works better with my hardw
 In addition to OpenComposite, I have been running OPENXR Toolkit and have found some good performance or visual gains from the use of this tool.  Some of the settings I use are visually tweaking the contrast or color vibrance in headset.  Play around with Turbo Mode to see if it gives you an increase.  I've also been testing some of the motion smoothing to see if that translates into a smoother picture for viewers of the stream
 [OpenXR Toolkit](https://mbucchia.github.io/OpenXR-Toolkit/)
 ##OTHER SYSTEM SETTINGS
-[![Image from Gyazo](https://i.gyazo.com/eb720b04e43d648b1ce11a6b633d4c42.png)](https://gyazo.com/eb720b04e43d648b1ce11a6b633d4c42)
-[![Image from Gyazo](https://i.gyazo.com/715ee3153f6a3c8103faf0dfba97ad54.png)](https://gyazo.com/715ee3153f6a3c8103faf0dfba97ad54)
+[![Image from Gyazo](https://i.gyazo.com/eb720b04e43d648b1ce11a6b633d4c42.jpg)](https://gyazo.com/eb720b04e43d648b1ce11a6b633d4c42)
+[![Image from Gyazo](https://i.gyazo.com/715ee3153f6a3c8103faf0dfba97ad54.jpg)](https://gyazo.com/715ee3153f6a3c8103faf0dfba97ad54)
 
 ## DCS GAME SETTINGS
 Current Graphics Settings
@@ -32,8 +32,8 @@ Current VR Tab Settings
 ## CURRENT MSFS SETTINGS
 
 [![Image from Gyazo](https://i.gyazo.com/f2ffdc9c6e69dd65218269e226c85bca.jpg)](https://gyazo.com/f2ffdc9c6e69dd65218269e226c85bca)
-[![Image from Gyazo](https://i.gyazo.com/56761ca9cbb234484acff74ac9eb37e5.png)](https://gyazo.com/56761ca9cbb234484acff74ac9eb37e5)
-[![Image from Gyazo](https://i.gyazo.com/830cfb96fe3665efa764d1a4cb7df285.png)](https://gyazo.com/830cfb96fe3665efa764d1a4cb7df285)
+[![Image from Gyazo](https://i.gyazo.com/56761ca9cbb234484acff74ac9eb37e5.jpg)](https://gyazo.com/56761ca9cbb234484acff74ac9eb37e5)
+[![Image from Gyazo](https://i.gyazo.com/830cfb96fe3665efa764d1a4cb7df285.jpg)](https://gyazo.com/830cfb96fe3665efa764d1a4cb7df285)
 
 
 ## Current OBS Capture Solution
