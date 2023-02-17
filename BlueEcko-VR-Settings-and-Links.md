@@ -22,8 +22,8 @@ I recommend the use of Open Composite.  I've found it works better with my hardw
 In addition to OpenComposite, I have been running OPENXR Toolkit and have found some good performance or visual gains from the use of this tool.  Some of the settings I use are visually tweaking the contrast or color vibrance in headset.  Play around with Turbo Mode to see if it gives you an increase.  I've also been testing some of the motion smoothing to see if that translates into a smoother picture for viewers of the stream
 [OpenXR Toolkit](https://mbucchia.github.io/OpenXR-Toolkit/)
 ##OTHER SYSTEM SETTINGS
-[![Image from Gyazo](https://i.gyazo.com/eb720b04e43d648b1ce11a6b633d4c42.jpg)](https://gyazo.com/eb720b04e43d648b1ce11a6b633d4c42)
-[![Image from Gyazo](https://i.gyazo.com/715ee3153f6a3c8103faf0dfba97ad54.jpg)](https://gyazo.com/715ee3153f6a3c8103faf0dfba97ad54)
+[![Image from Gyazo](https://i.gyazo.com/eb720b04e43d648b1ce11a6b633d4c42.png)](https://gyazo.com/eb720b04e43d648b1ce11a6b633d4c42)
+[![Image from Gyazo](https://i.gyazo.com/715ee3153f6a3c8103faf0dfba97ad54.png)](https://gyazo.com/715ee3153f6a3c8103faf0dfba97ad54)
 
 ## DCS GAME SETTINGS
 Current Graphics Settings
