@@ -30,10 +30,10 @@ Current Graphics Settings
 
 Current VR Tab Settings
 ## CURRENT MSFS SETTINGS
+[![Image from Gyazo](https://i.gyazo.com/f2ffdc9c6e69dd65218269e226c85bca.png)](https://gyazo.com/f2ffdc9c6e69dd65218269e226c85bca)
+[![Image from Gyazo](https://i.gyazo.com/56761ca9cbb234484acff74ac9eb37e5.png)](https://gyazo.com/56761ca9cbb234484acff74ac9eb37e5)
+[![Image from Gyazo](https://i.gyazo.com/830cfb96fe3665efa764d1a4cb7df285.png)](https://gyazo.com/830cfb96fe3665efa764d1a4cb7df285)
 
-![https://gyazo.com/f2ffdc9c6e69dd65218269e226c85bca](https://gyazo.com/f2ffdc9c6e69dd65218269e226c85bca)
-![https://gyazo.com/56761ca9cbb234484acff74ac9eb37e5](https://gyazo.com/56761ca9cbb234484acff74ac9eb37e5)
-![https://gyazo.com/830cfb96fe3665efa764d1a4cb7df285](https://gyazo.com/830cfb96fe3665efa764d1a4cb7df285)
 
 ## Current OBS Capture Solution
 Currently I am using a plugin for OBS that ties into Open Composite and captures it directly from the OpenXR stream.
