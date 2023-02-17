@@ -27,8 +27,10 @@ In addition to OpenComposite, I have been running OPENXR Toolkit and have found 
 
 ## DCS GAME SETTINGS
 Current Graphics Settings
-
+![https://i.gyazo.com/4933e9d958bf5cdfeca5ea2f6d81ed90.jpg](https://i.gyazo.com/4933e9d958bf5cdfeca5ea2f6d81ed90.jpg)
 Current VR Tab Settings
+![https://i.gyazo.com/3d86397c3f69771b6e84cc333c2825b5.png](https://i.gyazo.com/3d86397c3f69771b6e84cc333c2825b5.png)
+
 ## CURRENT MSFS SETTINGS
 
 [![Image from Gyazo](https://i.gyazo.com/f2ffdc9c6e69dd65218269e226c85bca.jpg)](https://gyazo.com/f2ffdc9c6e69dd65218269e226c85bca)
