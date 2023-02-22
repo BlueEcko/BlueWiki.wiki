@@ -34,6 +34,11 @@
 
 ![FlyInside B206](https://github.com/BlueEcko/BlueWiki/blob/main/CS206B.png)
 
+### Parallel 42
+* //42 FreedomFox / Fox2 [Link](https://orbxdirect.com/product/p42-freedomfox)
+
+![//42 FreedomFox / Fox2](https://github.com/BlueEcko/BlueWiki/blob/main/61c143dfab3b1-400x225.jpg)
+
 ## Freeware Aircraft
 
 [Here's a link to a page with Livery info (My creations/Personal Liveries/Links to other great ones)](https://github.com/BlueEcko/BlueWiki/wiki)
