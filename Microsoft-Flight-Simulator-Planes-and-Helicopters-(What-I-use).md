@@ -20,7 +20,7 @@
 ![H145 Action Pack](https://github.com/BlueEcko/BlueWiki/blob/main/Screenshot_20230222_032734.png)
 
 ### Black Square
-* Black Square Steam Gauges Mod for King Air 350 [Link] (https://www.justflight.com/product/steam-gauge-overhaul-analog-king-air)
+* Black Square Steam Gauges Mod for King Air 350 [Link](https://www.justflight.com/product/steam-gauge-overhaul-analog-king-air)
 
 ![Black Square Mod](https://github.com/BlueEcko/BlueWiki/blob/main/BLKSqSteam.jpg)
 
