@@ -10,6 +10,29 @@
 
 ![Got Friends Wilga35/80](https://github.com/BlueEcko/BlueWiki/blob/main/WILGA.png)
 
+### [Hype Performance Group]()
+* Airbus H145 Base Pack [Link](https://www.hypeperformancegroup.com/products/xxxx)
+
+![Airbus H145 Base Pack](https://github.com/BlueEcko/BlueWiki/blob/main/Screenshot_20230222_032649.png)
+
+* HPG H145 Action Pack (Strong Recommendation to get this also, adds so much more to the sim) [Link](https://www.hypeperformancegroup.com/products/hpg-h145-action-pack-expansion-early-access)
+![H145 Action Pack](https://github.com/BlueEcko/BlueWiki/blob/main/Screenshot_20230222_032734.png)
+
+###Black Square
+* Black Square Steam Gauges Mod for King Air 350 [Link] (https://www.justflight.com/product/steam-gauge-overhaul-analog-king-air)
+
+![Black Square Mod](https://github.com/BlueEcko/BlueWiki/blob/main/BLKSqSteam.jpg)
+
+### CowanSim
+* CowanSim M500E [Link](https://cowansim.com/product/500e-for-msfs/)
+
+![CowanSim 500E](https://github.com/BlueEcko/BlueWiki/blob/main/500E.jpg)
+
+### FlyInside
+* FlyInside Bell 206 [Link](https://flyinside-helis.com/home-206)
+
+![FlyInside B206](https://github.com/BlueEcko/BlueWiki/blob/main/CS206B.png)
+
 ## Freeware Aircraft
 
 [Here's a link to a page with Livery info (My creations/Personal Liveries/Links to other great ones)](https://github.com/BlueEcko/BlueWiki/wiki)
