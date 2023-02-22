@@ -4,6 +4,7 @@
 ### [GOT FRIENDS](https://www.got-friends.com/) 
 * Mini-500 [Link](https://www.got-friends.com/products/mini-500)
 ![Got Friends Mini-500](https://github.com/BlueEcko/BlueWiki/blob/main/MINI500.png)
+
 * Wilga 35/80 Series [Link](https://www.got-friends.com/products/pzl-104-wilga-35-80-series)
 ![Got Friends Wilga35/80](https://github.com/BlueEcko/BlueWiki/blob/main/WILGA.png)
 
