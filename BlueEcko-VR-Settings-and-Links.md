@@ -43,7 +43,10 @@ Currently I am using a plugin for OBS that ties into Open Composite and captures
 
 [https://github.com/Jabbah/OpenXR-Layer-OBSMirror/releases](https://github.com/Jabbah/OpenXR-Layer-OBSMirror/releases)
 
-I have two different inputs using the plugin that are sized differently for DCS and MSFS, the only difference is the MSFS capture needs to be cropped or zoomed a little more to cut off the VR masking/black area.  For DCS there is a file that will get rid of the VR mask. If you're looking for that reach out to me on discord. I have a file saved but cannot locate the source to link right now.
+I have two different inputs using the plugin that are sized differently for DCS and MSFS.  It's important to make sure that you are using Open Composite to set MSFS to use that library instead of SteamVR. You can do that by launching the opencomposite EXE file and making sure either the system default is open composite or you do it on an app by app setting with the tool.  
+
+DCS now allows a launch flag in the shortcut to launch in VR and use open composite vs Steam VR.
+(Example to be provided later of launch parameters.)
 
 ## Other places to find info and useful discord server links.
 [VR4DCS Discord](https://discord.gg/a2HuGsA)
