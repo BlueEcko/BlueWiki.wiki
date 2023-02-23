@@ -46,7 +46,7 @@ Currently I am using a plugin for OBS that ties into Open Composite and captures
 I have two different inputs using the plugin that are sized differently for DCS and MSFS.  It's important to make sure that you are using Open Composite to set MSFS to use that library instead of SteamVR. You can do that by launching the opencomposite EXE file and making sure either the system default is open composite or you do it on an app by app setting with the tool.  
 
 DCS now allows a launch flag in the shortcut to launch in VR and use open composite vs Steam VR.
-(Example to be provided later of launch parameters.)
+(--force_enable_VR --force_OpenXR)
 
 ## Other places to find info and useful discord server links.
 [VR4DCS Discord](https://discord.gg/a2HuGsA)
