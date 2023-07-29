@@ -1,7 +1,7 @@
 ## CASE
 * Lian Li PC-O11 Dynamic Tempered Glass ATX Mid-Tower Computer Case - White
 ## PROCESSOR
-* Ryzen 9 - 5900X
+* Ryzen 7 - 5800X3D
 ## GRAPHICS CARD
 * NVIDIA GeForce RTX 4090
 ## RAM
