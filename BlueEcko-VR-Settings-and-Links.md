@@ -2,9 +2,9 @@ Below you'll find my current settings or links to guides about how I have config
 
 # My Hardware
 
- - CPU - Ryzen 9 5900X (URL)
+ - CPU - Ryzen 7 5800X3D
  - GPU - Nvidia RTX 4090
- - RAM - 64Gb DDR4-4000 GSkill (URL)
+ - RAM - 64Gb DDR4-4000 G-Skill
  - Headset - HP Reverb G2
 
 ## NVIDIA CARD SETTINGS
