@@ -14,13 +14,15 @@
 ## MIC AND AUDIO
 * [BEACN Mix Create Audio Interface | Windows USB C Audio Mixer for Content Creators](https://www.amazon.com/dp/B09DJMQJLL?tag=blueecko-20)
 * [BEACN Dynamic USB Microphone for PC | Podcast and Streaming Microphone for Computer](https://www.amazon.com/dp/B09DHWCB6J?tag=blueecko-20)
-## FLIGHT CONTROLS
+## FLIGHT CONTROLS 
 * WinWing F-16EX Stick
 * WinWing Orion2 FA-18 Throttle
 * Virpil Collective with Constellation Alpha Left Hand Grip on Collective.
 * Virpil ACE Pedals
 * Virpil Chair Mount for Collective
 * VKB Gladiator NXT EVO Omni Throttle - GNX EVO Omni Throttle SCG Left Premium
+* [Honeycomb Aeronautical Alpha Flight Yoke & Switch Panel](https://www.amazon.com/dp/B07GX539NC?tag=blueecko-20)
+* [Honeycomb Bravo Flight Simulator Throttle Quadrant - Trim, Gear, Flaps, Autopilot, Radio Switch Panel](https://www.amazon.com/dp/B07SK43CJ6?tag=blueecko-20)
 ## MOUNTS
 I use and recommend [PREDATOR MOUNTS](https://www.predatormounts.com/discount/BLUEECKO?aff=15).  Use this link for my affiliate code to get a 5% discount.
 * Predator Desk/Table Mount - "Stalker" series × 1 WinWing Orion Throttle ☆FF Series☆
