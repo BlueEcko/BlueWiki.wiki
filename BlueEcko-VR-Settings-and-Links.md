@@ -2,10 +2,10 @@ Below you'll find my current settings or links to guides about how I have config
 
 # My Hardware
 
- - CPU - Ryzen 7 5800X3D
+ - CPU - Ryzen 7 7800X3D
  - GPU - Nvidia RTX 4090
- - RAM - 64Gb DDR4-4000 G-Skill
- - Headset - HP Reverb G2
+ - RAM - 64Gb DDR5-6000 G-Skill
+ - Headset - Varjo Aero
 
 ## NVIDIA CARD SETTINGS
 I have followed Thrud's recommendations on Nvidia Control Panel Settings from the link below.  Some options in my control panel are not on his page, but those were left at default if they are not specified to change by his document.
@@ -15,9 +15,6 @@ I have followed Thrud's recommendations on Nvidia Control Panel Settings from th
 [![Image from Gyazo](https://i.gyazo.com/c0fb749ef4f623cb1eab659e6406e86c.png)](https://gyazo.com/c0fb749ef4f623cb1eab659e6406e86c)
 [![Image from Gyazo](https://i.gyazo.com/d517ac52e0c5c2c191527d1405f87d1e.png)](https://gyazo.com/d517ac52e0c5c2c191527d1405f87d1e)
 
-## OPEN COMPOSITE
-I recommend the use of Open Composite.  I've found it works better with my hardware and seems to be more optimized.  Open Composite will bypass the need for running SteamVR between your Oculus or WMR headset and DCS.  The latest versions will install system wide and running the tool will allow you to globally switch to SteamVR or back to OpenXR for the rendering, or settings can be configured per application.
-[OpenComposite Link and Install Instructions](https://gitlab.com/znixian/OpenOVR#downloading-and-installation)
 ## OPENXR TOOL KIT
 In addition to OpenComposite, I have been running OPENXR Toolkit and have found some good performance or visual gains from the use of this tool.  Some of the settings I use are visually tweaking the contrast or color vibrance in headset.  Play around with Turbo Mode to see if it gives you an increase.  I've also been testing some of the motion smoothing to see if that translates into a smoother picture for viewers of the stream
 [OpenXR Toolkit](https://mbucchia.github.io/OpenXR-Toolkit/)
@@ -43,14 +40,7 @@ Currently I am using a plugin for OBS that ties into Open Composite and captures
 
 [https://github.com/Jabbah/OpenXR-Layer-OBSMirror/releases](https://github.com/Jabbah/OpenXR-Layer-OBSMirror/releases)
 
-I have two different inputs using the plugin that are sized differently for DCS and MSFS.  It's important to make sure that you are using Open Composite to set MSFS to use that library instead of SteamVR. You can do that by launching the opencomposite EXE file and making sure either the system default is open composite or you do it on an app by app setting with the tool.  
-
-DCS now allows a launch flag in the shortcut to launch in VR and use open composite vs Steam VR.
-(--force_enable_VR --force_OpenXR)
-
 ## Other places to find info and useful discord server links.
 [VR4DCS Discord](https://discord.gg/a2HuGsA)
 
 [OpenXR Toolkit Discord](https://discord.gg/WXFshwMnke)
-
-[OpenComposite Discord](https://discord.gg/zYA6Tzs)
