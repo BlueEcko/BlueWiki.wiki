@@ -1,11 +1,11 @@
 ## CASE
 * [Lian Li PC-O11 Dynamic Tempered Glass ATX Mid-Tower Computer Case - White](https://www.amazon.com/dp/B07F9TC5W7?tag=blueecko-20)
 ## PROCESSOR
-* [Ryzen 7 - 5800X3D](https://www.amazon.com/dp/B09VCJ2SHD?tag=blueecko-20)
+* [Ryzen 7 - 7800X3D](https://amazon.com/dp/B0BTZB7F88?&tag=blueecko-20)
 ## GRAPHICS CARD
 * [MSI Gaming GeForce RTX 4090 24GB GDRR6X 384-Bit HDMI/DP Nvlink Tri-Frozr 3 Ada Lovelace Architecture Graphics Card](https://www.amazon.com/dp/B0BG959RCF?tag=blueecko-20)
 ## RAM
-* [G.Skill Trident Z NEO Series 64GB (4 x 16GB) 288-Pin SDRAM DDR4 4000](https://www.amazon.com/dp/B08TQH3JDQ?tag=blueecko-20)
+* [G.SKILL Trident Z5 Neo RGB Series (AMD Expo) DDR5 RAM 64GB (2x32GB)](https://amazon.com/dp/B0BJNTRFMP?&tag=blueecko-20)
 ## MONITORS
 * 2X [MSI Optix MAG321CQR 31.5" 2K WQHD (2560 x 1440) 144Hz Wide Curved Screen](https://www.amazon.com/dp/B0B836D41P?tag=blueecko-20)
 ## MISC
@@ -31,6 +31,7 @@ I use and recommend [PREDATOR MOUNTS](https://www.predatormounts.com/discount/BL
 * The Phoenix Attachment System w/ Phoenix Top Plate × 1 
 * MousePad Desk/Table Mount × 1 Stalker Series
 ## VR
+* [VARJO AERO VR HEADSET with 2 2.0 Base Stations](https://varjo.com/products/aero/).
 * [HP Reverb G2 VR Headset with Controller, Adjustable Lenses & Speakers from Valve](https://www.amazon.com/dp/B08TB5J7KY?tag=blueecko-20).
 * [See this wiki page for current VR Settings and tools I use.](https://github.com/BlueEcko/BlueWiki/wiki/BlueEcko's-VR-Settings-and-Links)
 ## CHAIR
