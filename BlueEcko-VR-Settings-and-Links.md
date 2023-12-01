@@ -5,7 +5,7 @@ Below you'll find my current settings or links to guides about how I have config
  - CPU - Ryzen 7 7800X3D
  - GPU - Nvidia RTX 4090
  - RAM - 64Gb DDR5-6000 G-Skill
- - Headset - Varjo Aero
+ - Headset - Varjo Aero and HP Reverb G2
 
 ## NVIDIA CARD SETTINGS
 I have followed Thrud's recommendations on Nvidia Control Panel Settings from the link below.  Some options in my control panel are not on his page, but those were left at default if they are not specified to change by his document.
