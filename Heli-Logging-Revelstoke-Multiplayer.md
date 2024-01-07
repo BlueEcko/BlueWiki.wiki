@@ -13,9 +13,6 @@ In this mission you can fly randomized cargo missions online with friends using 
 3. Tool Delivery Tasking- Deliver supplies/tools to helipads to resupply the crew!
 4. Logging Transport Tasking - Retrieve Logs from the logging sites and return them to the mill.
 
-[#](https://davux.com/docs/mission/FIREFIGHTING_ANYWHERE.html#requirements)Requirements
----------------------------------------------------------------------------------------
-
 ## Requirements
 You must have the following products installed:
 
@@ -27,7 +24,6 @@ Optionally, you can add the following file and expand your sites for additional 
 * [Heli Logging Revelstoke BC. CA - Lake View Addition by WingBoss](https://flightsim.to/file/66781/heli-logging-revelstoke-bc-ca-lake-view-addition)
 
 ## Setup
--------------------------------------------------------------------------
 
 1. Place the contents of the zip in your community folder.
 2. Open Hype Operations Center
