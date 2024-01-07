@@ -66,6 +66,7 @@ When you choose to play online:
 ![](https://davux.com/docs/mission/FF_Anywhere_RoomPasswords.jpg)
 
 ## Proceeding with the mission
+![](https://github.com/BlueEcko/BlueWiki/blob/main/Heli-Logging-Revelstoke-Multiplayer_beforetakeoff.jpg)
 You select Offline(Single Player) or Online (Multiplayer) and finish the configuration and connect to a room the mission tasking begins.
 
 You should configure your helicopter before flight, you will want to assure "Remote HooK" is enabled and set your fuel accordingly.  The Huge Logs Bundle is heavy, and you will not be able to lift with fuel weights too high.  I recommend 25%
