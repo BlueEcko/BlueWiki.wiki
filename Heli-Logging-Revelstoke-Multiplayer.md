@@ -40,21 +40,20 @@ You need to prepare a binding on your controller for TOGGLE YAW DAMPER. This key
 Click: When you are over land and the cargo object is touching the ground, clicking will attach or detach the object.
 
 ## Start the mission
-![](https://davux.com/docs/mission/FF_Anywhere_Activate.jpg)
+![](https://github.com/BlueEcko/BlueWiki/blob/main/Heli-Logging-Revelstoke-Multiplayer_STEPS.jpg)
 
 1.  Select the Missions app on the tablet.
 2.  Select the Library section of the mission app. If you have a mission already in progress, you'll see a red Abort Mission button instead of the library. Aborting the mission will go back to the library.
 3.  Navigate into the `HPG Missions Cargo` folder
 4.  Select the `Heli Logging Revelstoke Multiplayer X.x.x` mission.
 
-You'll now see the mission setup.
+## Mission Setup
+![](https://github.com/BlueEcko/BlueWiki/blob/main/Heli-Logging-Revelstoke-Multiplayer_Briefing.jpg)
 
-## Choose Online or Offline game play
------------------------------------------------------------------------------------------------------------------------------------
+After you launch the mission you will see the following screen.  The dynamic scenery detection will show "Not Installed if you don't have the required scenery, and will check for the add-on lakeview scenery and enable additional sites if it's detected.
+* If you follow the link, download and install the scenery your sim will need to be restarted for it to detect and load the scenery properly.
 
-![](https://davux.com/docs/mission/FF_Anywhere_OnlineOrOffline.jpg)
-
-After you launch the mission you will need to decide if you want to play offline or if you will connect to the server and use a room there. Offline game play is single player only.
+Once Checks are complete, you will need to decide if you want to play offline or if you will connect to the server and use a room there. Offline game play is single player only.
 
 You can create and manage rooms at any time, by visiting [Hype Multiplayer Management (opens new window)](https://davux.com/dispatcher/).
 
@@ -66,52 +65,11 @@ When you choose to play online:
 
 ![](https://davux.com/docs/mission/FF_Anywhere_RoomPasswords.jpg)
 
-[#](https://davux.com/docs/mission/FIREFIGHTING_ANYWHERE.html#choose-to-become-the-mission-host-or-continue-as-a-player)Choose to become the mission host or continue as a player
----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+## Proceeding with the mission
+You select Offline(Single Player) or Online (Multiplayer) and finish the configuration and connect to a room the mission tasking begins.
 
-![](https://davux.com/docs/mission/FF_Anywhere_HostOrPlayer.jpg)
+You should configure your helicopter before flight, you will want to assure "Remote HooK" is enabled and set your fuel accordingly.  The Huge Logs Bundle is heavy, and you will not be able to lift with fuel weights too high.  I recommend 25%
 
-One player must become the host. The host aircraft will conduct fire spreading calculations and manage the fires. The host must not disconnect or abort the mission.
+Follow your track line to the cargo and complete your first run!  After the cargo is released you will have one point added to your score and a new task will be randomly generated.
 
--   `Become Mission Host`: You will become the host and have access to fire controls
--   `Wait for Host (I am a Player)`: You will still need to wait for the host to join
-
-NOTE: When playing offline you will not be asked as you must always be the host when playing alone.
-
-[#](https://davux.com/docs/mission/FIREFIGHTING_ANYWHERE.html#choose-your-firefighting-attachment)Choose your firefighting attachment
--------------------------------------------------------------------------------------------------------------------------------------
-
-![](https://davux.com/docs/mission/FF_Anywhere_ToolSelect.jpg) Now that you have set the mission up, you may land your aircraft and choose to attach the bambi bucket or heli-torch.
-
-The object will appear in front of your aircraft after selecting the option in the mission.
-
-![](https://davux.com/docs/mission/FF_Anywhere_HeliTorch.jpg)
-
-[#](https://davux.com/docs/mission/FIREFIGHTING_ANYWHERE.html#start-a-fire)Start a fire
----------------------------------------------------------------------------------------
-
-The fire isn't started yet, you won't see any fire icons on the tablet or DMAP just yet.
-
-You can start a fire multiple ways:
-
-1.  Using the web client, click on the map and then click `Start a fire`.
-2.  Using the aircraft, click on the map and then click `Start fire`
-3.  Using the aircraft heli-torch, hold down `TOGGLE YAW DAMPER` to start new fires. It's best to use ground crews to manage these fires instead of allowing them to spread.
-
-[#](https://davux.com/docs/mission/FIREFIGHTING_ANYWHERE.html#fight-the-fires)Fight the fires
----------------------------------------------------------------------------------------------
-
-Once you've attached the bambi bucket, you're ready to hover over a water source and fill up.
-
-Fill up your bucket:
-
-1.  Enter a hover and slowly descend to about 20 feet
-2.  You'll see the bucket start to fill a) on the tablet notification bar and b) on the VMS:DATA display on the MFD.
-3.  If you are too heavy, you can bleed off water by holding down the `TOGGLE YAW DAMPER` button to bleed off some water. It's recommended to use no more than 30% fuel while doing bambi operations.
-
-Now you may fly over the fire (don't get too close as it can damage your aircraft) and hold down `TOGGLE YAW DAMPER` for the entire time you want to drop. You can hold down the button just long enough and reserve water to drop again.
-
-[#](https://davux.com/docs/mission/FIREFIGHTING_ANYWHERE.html#managing-the-mission)Managing the mission
--------------------------------------------------------------------------------------------------------
-
-![](https://davux.com/docs/mission/FF_Anywhere_WebClient.jpg) Using the web client you may manage the mission by establishing and removing ground crews, monitoring activity and creating more fires.
+Now get to work. They're waiting for you.
